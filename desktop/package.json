@@ -44,7 +44,7 @@
     "compare-versions": "6.1.1",
     "dayjs": "1.11.10",
     "framer-motion": "10.16.9",
-    "js-yaml": "4.1.0",
+    "js-yaml": "4.1.1",
     "lodash.debounce": "4.0.8",
     "markdown-to-jsx": "7.3.2",
     "react": "18.2.0",
@@ -55,7 +55,7 @@
     "react-router": "6.20.0",
     "react-router-dom": "6.20.0",
     "tauri-plugin-store-api": "https://github.com/tauri-apps/tauri-plugin-store#v1",
-    "uuid": "9.0.1"
+    "uuid": "14.0.0"
   },
   "devDependencies": {
     "@tanstack/eslint-plugin-query": "4.36.1",
@@ -74,7 +74,7 @@
     "eslint-plugin-react-hooks": "4.6.0",
     "prettier": "3.0.3",
     "typescript": "5.0.4",
-    "vite": "4.4.9"
+    "vite": "6.4.2"
   },
   "resolutions": {
     "lodash": "4.17.21"
